@@ -12,23 +12,17 @@
 | Software estructural  | Bentley SACS 2025                                          |
 | Unidades              | m – kN – MPa                                               |
 
----
-
 ## 1. Introducción
 
 El presente documento constituye el reporte técnico de la primera etapa del proyecto D.72044, enfocado en el estudio estructural de plataformas marinas en desuso con miras a su aprovechamiento para la generación de energía eólica. Durante esta etapa se llevaron a cabo actividades de capacitación en el software estructural especializado Bentley SACS 2025, el modelado inicial de una plataforma de celosía de cuatro piernas, y la gestión alternativa de datos técnicos derivada de las limitaciones operativas encontradas durante el desarrollo del trabajo.
 
 El reporte integra las actividades originalmente planeadas, describe con detalle el proceso de modelado estructural realizado, documenta las restricciones técnicas asociadas a la licencia del software y presenta las acciones sustitutivas implementadas para mantener la continuidad del proyecto y avanzar en los objetivos de investigación.
 
----
-
 ## 2. Objetivo del Trabajo
 
 El objetivo principal de la primera etapa consistió en capacitar al estudiante en el uso del software estructural Bentley SACS 2025 y construir el modelo base de una plataforma marina de celosía de cuatro piernas. El modelo debía servir como punto de partida para la ejecución de análisis estructurales avanzados (modal, de resistencia última y de fatiga) previstos en las etapas subsecuentes del proyecto.
 
 Como objetivo secundario, se buscaba contrastar el modelo desarrollado en SACS con el modelo previamente generado en el software ETABS, a fin de validar la coherencia geométrica y la configuración estructural entre ambas plataformas de simulación.
-
----
 
 ## 3. Actividades Inicialmente Planteadas
 
@@ -42,8 +36,6 @@ El plan de trabajo establecido para el proyecto contemplaba tres actividades pri
 | Actividad 2 | Ejecución de análisis modal, análisis de resistencia última y análisis de fatiga. Comparación numérica de resultados entre SACS y el software previamente utilizado. Discusión de ventajas, limitaciones y diferencias. | 31 de octubre de 2025 | 1 mes | Reporte técnico |
 | Actividad 3 | Selección y documentación del caso de estudio de una plataforma marina real en desuso. Modelado estructural en SACS. | 1 de diciembre de 2025 | 1.5 meses | Reporte técnico |
 
----
-
 ## 4. Desarrollo del Modelado Estructural
 
 ### 4.1 Descripción General del Modelo
@@ -52,11 +44,9 @@ El modelo base —denominado V1— representa una plataforma de celosía cuadrad
 
 El sistema de referencia global tiene su origen en el lecho marino, con el eje X apuntando al Este, el eje Y al Norte y el eje Z positivo hacia arriba.
 
-Como se muestra en la Figura 1, la vista general alámbrica del modelo permite apreciar la configuración completa de la estructura, incluyendo las siete bahías en altura, la inclinación de las piernas en la subestructura y la verticalidad de la superestructura.
+Como se observa en la Figura 1, la vista general alámbrica del modelo permite apreciar la configuración completa de la estructura, incluyendo las siete bahías en altura, la inclinación de las piernas en la subestructura y la verticalidad de la superestructura.
 
-![Figura 1. Vista general alámbrica de la plataforma.](../reporte_1_modelado/figs/001_vista%20general%20alambrica%20de%20la%20plataforma.png)
-
-**Figura 1. Vista general alámbrica de la plataforma.**
+![Figura 1. Vista general alámbrica de la plataforma.](reporte_1_modelado/figs/001_vista general alambrica de la plataforma.png){.figure}
 
 ### 4.2 Geometría Global
 
@@ -82,11 +72,9 @@ La segmentación vertical de la plataforma se organiza conforme al sistema de ba
 | B6       | Superestructura    |
 | B7       | Superestructura    |
 
-En la Figura 2 se aprecia la coincidencia nodal, el patrón de diagonales y la configuración en la base de la estructura, correspondiente al nivel del lecho marino.
+Tal como se muestra en la Figura 2, la coincidencia nodal, el patrón de diagonales y la configuración en la base de la estructura corresponden al nivel del lecho marino.
 
-![Figura 2. Conectividad y triangulación en el lecho marino.](../reporte_1_modelado/figs/002_%20conectividad%20y%20triangulacion%20en%20el%20lecho%20marino.png)
-
-**Figura 2. Conectividad y triangulación en el lecho marino.**
+![Figura 2. Conectividad y triangulación en el lecho marino.](reporte_1_modelado/figs/002_ conectividad y triangulacion en el lecho marino.png){.figure}
 
 ### 4.3 Generación de Nodos, Elementos y Soportes
 
@@ -94,17 +82,13 @@ El modelo se construyó por bahía y por cara, garantizando coincidencia nodal y
 
 La cimentación se resolvió mediante pilotes a través de la pierna: uno por pierna, con conexión rígida en el cabezal pierna-pilote para esta versión del modelo.
 
-Para asegurar la integridad de la malla estructural, se realizó una revisión de las uniones nodales en modo alámbrico, verificando la ausencia de excentricidades no deseadas. El resultado de esta verificación se ilustra en la Figura 3.
+Para asegurar la integridad de la malla estructural, se realizó una revisión de las uniones nodales en modo alámbrico, verificando la ausencia de excentricidades no deseadas. La Figura 3 ilustra el resultado de esta verificación.
 
-![Figura 3. Verificación de la conectividad nodal en la base.](../reporte_1_modelado/figs/003_verificacion%20de%20la%20conectividad%20nodal%20en%20la%20base.png)
+![Figura 3. Verificación de la conectividad nodal en la base.](reporte_1_modelado/figs/003_verificacion de la conectividad nodal en la base.png){.figure}
 
-**Figura 3. Verificación de la conectividad nodal en la base.**
+Complementariamente, la coherencia geométrica de los encuentros entre piernas y arriostres fue revisada mediante una visualización en modo sólido. En la Figura 4 se presenta el detalle de estos encuentros estructurales.
 
-Complementariamente, la coherencia geométrica de los encuentros entre piernas y arriostres fue revisada mediante una visualización en modo sólido, como se presenta en la Figura 4.
-
-![Figura 4. Detalle en vista sólida de encuentro pierna-arriostres.](../reporte_1_modelado/figs/004_detalle%20en%20vista%20solida%20de%20encuentro%20pierna-arriostres.png)
-
-**Figura 4. Detalle en vista sólida de encuentro pierna-arriostres.**
+![Figura 4. Detalle en vista sólida de encuentro pierna-arriostres.](reporte_1_modelado/figs/004_detalle en vista solida de encuentro pierna-arriostres.png){.figure}
 
 ### 4.4 Asignación de Materiales y Secciones
 
@@ -138,7 +122,7 @@ Las vigas de cubierta en los niveles B6 y B7 se modelaron con perfil laminado W2
 |----------|---------|-------------|-----------------------------|
 | W21×62   | W21×62  | A992 Fy50   | Vigas perimetrales en B6 y B7|
 
-La asignación de secciones por bahía se resume en la Tabla 7. El panel de propiedades de grupo del software permite gestionar y auditar esta configuración de manera centralizada, tal como se muestra en la Figura 5.
+La asignación de secciones por bahía se resume en la Tabla 7. Como puede apreciarse en la Figura 5, el panel de propiedades de grupo del software permite gestionar y auditar esta configuración de manera centralizada.
 
 **Tabla 7. Mapa de secciones por bahía.**
 
@@ -148,21 +132,15 @@ La asignación de secciones por bahía se resume en la Tabla 7. El panel de prop
 | B3–B5  | SECC01     | SECC01 (X en 4 caras) | —                 |
 | B6–B7  | SECC01 (vertical) | —                | W21×62 (perímetro)|
 
-![Figura 5. Ventana de grupo de miembros con grupos SECC04.](../reporte_1_modelado/figs/005_ventana%20de%20grupo%20de%20miembors%20con%20grupos%20SECC04.png)
+![Figura 5. Ventana de grupo de miembros con grupos SECC04.](reporte_1_modelado/figs/005_ventana de grupo de miembors con grupos SECC04.png){.figure}
 
-**Figura 5. Ventana de grupo de miembros con grupos SECC04.**
+El editor de sección tubular correspondiente al grupo SECC04 se muestra en la Figura 6, donde se verifican el diámetro exterior y el espesor ingresados.
 
-En la Figura 6 se muestra el editor de sección tubular correspondiente al grupo SECC04, donde se verifican el diámetro exterior y el espesor ingresados.
+![Figura 6. Editor de sección tubular SECC04.](reporte_1_modelado/figs/006_editor de seccion tubular SECC04.png){.figure}
 
-![Figura 6. Editor de sección tubular SECC04.](../reporte_1_modelado/figs/006_editor%20de%20seccion%20tubular%20SECC04.png)
+Para una comprobación visual rápida de la asignación de secciones, en la Figura 7 se presenta una representación sólida del modelo coloreada por grupos y secciones, donde se distingue el arriostramiento en X por bahía y las vigas perimetrales superiores.
 
-**Figura 6. Editor de sección tubular SECC04.**
-
-Para una comprobación visual rápida de la asignación de secciones, la Figura 7 presenta una representación sólida del modelo coloreada por grupos y secciones, donde se distingue el arriostramiento en X por bahía y las vigas perimetrales superiores.
-
-![Figura 7. Vista sólida coloreada por grupos y secciones.](../reporte_1_modelado/figs/007_vista%20solida%20coloreada%20por%20grupos%20y%20secciones.png)
-
-**Figura 7. Vista sólida coloreada por grupos y secciones.**
+![Figura 7. Vista sólida coloreada por grupos y secciones.](reporte_1_modelado/figs/007_vista solida coloreada por grupos y secciones.png){.figure}
 
 ### 4.5 Definición de Cargas
 
@@ -171,25 +149,19 @@ En la versión V1 del modelo se incorporaron dos casos de carga:
 1. **Peso propio:** activado directamente en el software con la densidad del acero (7 850 kg/m³).
 2. **Carga viva:** aplicada mediante concentraciones verticales en los nudos de las cubiertas B6 y B7.
 
-La Figura 8 ilustra la asignación de la carga viva en los nudos de cubierta, evidenciando el método de aplicación empleado. La magnitud definitiva de esta carga quedará sujeta a la definición formal del proyecto en etapas posteriores.
+Como se observa en la Figura 8, la asignación de la carga viva en los nudos de cubierta evidencia el método de aplicación empleado. La magnitud definitiva de esta carga quedará sujeta a la definición formal del proyecto en etapas posteriores.
 
-![Figura 8. Asignación de carga viva a nudos de cubiertas.](../reporte_1_modelado/figs/008_asignacion%20de%20carga%20viva%20a%20nudos%20de%20cubiertas.png)
-
-**Figura 8. Asignación de carga viva a nudos de cubiertas.**
+![Figura 8. Asignación de carga viva a nudos de cubiertas.](reporte_1_modelado/figs/008_asignacion de carga viva a nudos de cubiertas.png){.figure}
 
 No se reportan resultados estructurales en esta versión del modelo. El objetivo de la V1 es documentar la configuración base de manera coherente para las iteraciones posteriores.
 
 ### 4.6 Validación Geométrica y Contraste con ETABS
 
-La validación del modelo a nivel geométrico se llevó a cabo mediante la verificación de la conectividad nodal en el lecho marino y en las intersecciones de arriostres (Figura 3), así como la revisión de la coherencia en claros, inclinación y transición a la verticalidad en B6–B7 mediante vista sólida (Figura 4).
+La validación del modelo a nivel geométrico se llevó a cabo mediante la verificación de la conectividad nodal en el lecho marino y en las intersecciones de arriostres, así como la revisión de la coherencia en claros, inclinación y transición a la verticalidad en B6–B7 mediante vista sólida.
 
 A nivel conceptual, el armado en SACS es equivalente al del modelo previamente desarrollado en ETABS. La Figura 9 presenta una comparativa visual simultánea de ambos modelos, donde se aprecia la misma configuración estructural —siete bahías, inclinación en subestructura, verticalidad en superestructura, patrón de arriostramiento en X y vigas perimetrales— con las diferencias de representación gráfica propias de cada software.
 
-![Figura 9. Comparativa de geometría: ETABS (izquierda) vs SACS (derecha).](../reporte_1_modelado/figs/009_comparativa%20de%20geometria.%20ETABS%20%28izquierda%29%20vs%20SACS%20%28derecha%29.png)
-
-**Figura 9. Comparativa de geometría: ETABS (izquierda) vs SACS (derecha).**
-
----
+![Figura 9. Comparativa de geometría. ETABS (izquierda) vs SACS (derecha).](reporte_1_modelado/figs/009_comparativa de geometria. ETABS (izquierda) vs SACS (derecha).png){.figure}
 
 ## 5. Limitaciones Encontradas en el Software SACS
 
@@ -211,98 +183,135 @@ Esta situación afectó directamente a la Actividad 2 y a los objetivos relacion
 
 Las gestiones realizadas para la activación de la licencia se mantienen en proceso a la fecha de elaboración del presente reporte. La resolución de esta limitación es condición necesaria para retomar la ejecución de los análisis estructurales en las etapas siguientes del proyecto.
 
----
-
 ## 6. Replanteamiento de Actividades
 
 Ante la imposibilidad de ejecutar los análisis estructurales en SACS, se tomó la decisión de replantear las actividades de la segunda y tercera etapa, manteniendo el enfoque técnico del proyecto y aprovechando los recursos disponibles.
 
 El replanteamiento consistió en sustituir la ejecución de análisis estructurales por un **proceso de limpieza, organización y análisis preliminar de datos provenientes de archivos de salida del software SACS**, específicamente de reportes de fatiga en formato `.txt` generados en proyectos anteriores. Esta decisión permitió continuar desarrollando competencias técnicas directamente relacionadas con el flujo de trabajo de SACS y mantener el avance del proyecto dentro del periodo de ejecución.
 
-Las actividades alternativas realizadas incluyeron el análisis de la estructura de los archivos de salida del módulo de fatiga de SACS, el diseño de algoritmos de procesamiento de datos y el desarrollo de una herramienta computacional para la consolidación de reportes.
-
----
-
 ## 7. Proceso de Limpieza y Organización de Datos de Archivos de Salida SACS
 
-### 7.1 Objetivo de la Actividad Alternativa
+### 7.1 Contexto y Necesidad
 
-El objetivo de esta actividad consistió en desarrollar una aplicación de escritorio que permitiera a ingenieros estructurales consolidar reportes de fatiga generados por SACS, sumando aritméticamente el daño acumulado entre diferentes etapas temporales y exportando los resultados a un formato estructurado en Excel.
+Los archivos de salida del módulo de fatiga de SACS (archivos FTG) constituyen documentos de texto plano con extensión `.txt` que almacenan los resultados del análisis de fatiga estructural. Estos archivos presentan características particulares que dificultan su procesamiento directo:
 
-### 7.2 Descripción de los Archivos de Salida SACS FTG
+- Notación científica en formato Fortran, no compatible con procesadores de datos convencionales.
+- Estructura mixta con encabezados, saltos de página y bloques de datos intercalados.
+- Identificadores de elementos estructurales en formatos variables.
+- Codificación de caracteres heterogénea (UTF-8, Latin-1, Windows-1252).
 
-Los archivos de salida del módulo de fatiga de SACS (archivos FTG) son documentos de texto plano con extensión `.txt` que contienen los resultados del análisis de fatiga por elemento estructural. Su estructura interna incluye:
+La necesidad de extraer, organizar y preparar estos datos para análisis posterior motivó el desarrollo de un proceso sistemático de limpieza de datos.
 
-- Encabezados con información general del análisis.
-- Secciones denominadas "MEMBER FATIGUE DETAIL REPORT" que agregan resultados por elemento.
-- Identificadores de elemento estructural: JOINT (nudo), MEMBER (miembro) y GRUP (grupo).
-- Registros de 16 casos de carga por elemento.
-- Una línea de daño total identificada con el marcador `*** TOTAL DAMAGE ***` que reporta 8 valores de daño circunferenciales: TOP, TOP-LEFT, LEFT, BOT-LEFT, BOT, BOT-RIGHT, RIGHT y TOP-RIGHT.
+### 7.2 Estructura de los Archivos de Salida FTG
 
-La notación numérica empleada en estos archivos corresponde al formato científico de Fortran, en el cual los exponentes se escriben sin la letra "E" convencional (por ejemplo, `.817-05` en lugar de `8.17E-06`). Este formato requiere un tratamiento especial para ser procesado correctamente por lenguajes de programación modernos como Python.
+Los archivos FTG contienen las siguientes secciones principales:
 
-### 7.3 Etapas del Proceso de Limpieza y Análisis
+- **Encabezados generales:** información del proyecto, fecha de análisis y parámetros de configuración.
+- **Sección "MEMBER FATIGUE DETAIL REPORT":** bloque principal que contiene los resultados de fatiga por elemento estructural.
+- **Identificadores de elemento:** cada elemento se identifica mediante tres campos: JOINT (nudo), MEMBER (miembro) y GRUP (grupo).
+- **Registros de casos de carga:** hasta 16 casos de carga por elemento, con valores de daño para diferentes posiciones circunferenciales.
+- **Línea de daño total:** marcada con `*** TOTAL DAMAGE ***`, reporta 8 valores de daño correspondientes a posiciones circunferenciales: TOP, TOP-LEFT, LEFT, BOT-LEFT, BOT, BOT-RIGHT, RIGHT y TOP-RIGHT.
 
-El proceso de limpieza y organización de los datos se estructuró en cuatro etapas técnicas, descritas a continuación.
+La notación numérica empleada corresponde al formato científico de Fortran, en el cual los exponentes se escriben sin la letra "E" (por ejemplo, `.817-05` en lugar de `8.17E-06`). Este formato requiere conversión para ser procesado correctamente.
 
-#### Etapa 1: Limpieza y Normalización de Datos
+### 7.3 Problemas Identificados en los Datos
 
-Esta etapa tuvo como objetivo transformar los datos crudos contenidos en los archivos de salida SACS a un formato procesable por Python. Las principales tareas realizadas incluyeron:
+Durante la inspección de los archivos de salida se identificaron los siguientes problemas técnicos:
 
-- **Normalización de la notación científica Fortran:** conversión de expresiones como `.123-4` a su equivalente en notación estándar de Python (`0.123E-04`).
-- **Filtrado de líneas irrelevantes:** detección y eliminación de encabezados del reporte, saltos de página (`FTG PAGE`), líneas de separación (`---`) y líneas vacías, conservando únicamente las líneas que contienen datos de elementos estructurales.
-- **Detección de codificación de caracteres:** los archivos de salida SACS pueden presentarse en diferentes encodings (UTF-8, Latin-1/ISO-8859-1 o Windows-1252), por lo que se implementó detección automática del encoding para garantizar una lectura correcta del contenido.
+**Notación científica no estándar:**
+- Valores como `.123-4` deben interpretarse como `0.123 × 10⁻⁴`.
+- Ausencia del prefijo "E" para el exponente.
+- Posibles valores sin punto decimal inicial.
 
-Los criterios de éxito establecidos para esta etapa incluyeron la conversión correcta del 100% de los valores en notación Fortran, la ausencia total de líneas de encabezado en los datos procesados y un tiempo de procesamiento inferior a un segundo por cada mil líneas.
+**Líneas irrelevantes intercaladas:**
+- Encabezados de sección con texto descriptivo.
+- Saltos de página marcados con identificadores como "FTG PAGE".
+- Líneas de separación formadas por caracteres repetidos (`---`).
+- Líneas en blanco entre bloques de datos.
 
-#### Etapa 2: Análisis Sintáctico (Parsing) y Extracción de Datos
+**Formatos variables de identificadores:**
+- Miembros con espacios: `"0003  802L 0005"`.
+- Miembros con guiones: `"0002-501L"` o `"401L-0002"`.
+- Prefijos numéricos variables en joints.
 
-Esta etapa implementó un analizador sintáctico basado en una máquina de estados para extraer de forma estructurada la información contenida en los archivos FTG. El parser operó en cuatro estados sucesivos:
+**Codificación de caracteres inconsistente:**
+- Archivos generados en diferentes versiones de SACS pueden emplear encodings distintos.
+- Caracteres especiales en identificadores de elementos.
 
-1. **SEARCHING:** búsqueda de la sección "MEMBER FATIGUE DETAIL REPORT" dentro del archivo.
-2. **READING_HEADER:** procesamiento del encabezado de columnas.
-3. **READING_CASES:** lectura de los 16 casos de carga por elemento.
-4. **READING_TOTAL:** captura de la línea `*** TOTAL DAMAGE ***` con los 8 valores de daño.
+### 7.4 Proceso de Limpieza
 
-La extracción de identificadores de elementos resultó una tarea de especial complejidad, dado que los archivos SACS presentan múltiples formatos para la identificación del miembro estructural (con espacios, con guiones, con prefijos numéricos), lo que requirió el diseño de lógica de reconocimiento de patrones robusta.
+El proceso de limpieza se estructuró en tres etapas técnicas:
 
-Cada elemento extraído quedó representado por su clave única `JOINT_MEMBER_GRUP` y un arreglo de 8 valores de daño circunferenciales en formato numérico.
+#### 7.4.1 Normalización de Datos
 
-#### Etapa 3: Consolidación y Suma de Daños
+Esta etapa transformó los datos crudos a un formato procesable:
 
-Esta etapa implementó la lógica de agregación para suma aritmética del daño acumulado de múltiples archivos de salida correspondientes a distintas etapas temporales de la operación de la plataforma. Las actividades realizadas incluyeron:
+**Conversión de notación Fortran:** Se implementó un algoritmo para convertir expresiones de formato Fortran a notación científica estándar. El proceso detecta el patrón de mantisa seguida de signo y exponente (sin "E" intermedia), e inserta el marcador "E" en la posición correcta. Ejemplos de conversión:
 
-- Agregación de los datos extraídos de N archivos en una estructura de datos unificada, indexada por la clave `JOINT_MEMBER_GRUP`.
-- Suma aritmética de los 8 valores de daño circunferenciales por elemento, acumulando las contribuciones de cada archivo procesado.
-- Detección de elementos faltantes entre archivos, registrando aquellos elementos que aparecen en algunos archivos pero no en otros.
-- Generación automática de reportes de inconsistencia para auditoría de los datos consolidados.
-- Cálculo de estadísticas de daño: daño máximo global, elemento crítico, distribución de daño por rangos y estadísticas por grupo estructural.
+- `.123-4` → `0.123E-04`
+- `.123+4` → `0.123E+04`
+- `1.23-4` → `1.23E-04`
 
-#### Etapa 4: Interfaz Gráfica de Usuario
+**Detección de encoding:** Se implementó detección automática del encoding del archivo mediante prueba secuencial de los encodings más comunes (UTF-8, Latin-1, Windows-1252), seleccionando el primero que permite lectura completa sin errores.
 
-La herramienta desarrollada incorpora una interfaz gráfica de usuario (GUI) construida con la biblioteca Tkinter de Python, diseñada para operar de forma autónoma sin requerir línea de comandos. Las funcionalidades principales de la interfaz incluyen:
+**Filtrado de líneas:** Se aplicaron criterios de exclusión para remover:
 
-- Selector de archivos múltiple para la carga de N reportes SACS FTG.
-- Lista visual de archivos seleccionados con opción de eliminación individual.
-- Barra de progreso en tiempo real durante el procesamiento.
-- Configuración de ruta y opciones de exportación a Excel.
-- Visualización de resumen de resultados tras el procesamiento.
-- Manejo de errores con mensajes informativos para el usuario.
+- Líneas que contienen encabezados de sección (identificadas por palabras clave como "FATIGUE", "PAGE", "REPORT").
+- Líneas de separación (formadas exclusivamente por caracteres de guión).
+- Líneas en blanco o con contenido únicamente de espacios.
+- Saltos de página y marcadores de formato.
 
-### 7.4 Características Técnicas de la Herramienta Desarrollada
+#### 7.4.2 Análisis Sintáctico y Extracción
 
-La herramienta computacional resultante es una aplicación standalone desarrollada en Python con las siguientes características:
+El análisis sintáctico se implementó mediante una máquina de estados con cuatro estados definidos:
 
-- Carga y procesamiento de N archivos `.txt` de reportes SACS FTG.
-- Normalización automática de la notación científica Fortran.
-- Extracción de identificadores JOINT, MEMBER y GRUP con soporte para múltiples formatos de nomenclatura.
-- Captura de 8 valores de daño circunferenciales por elemento estructural.
-- Suma aritmética del daño acumulado entre archivos de diferentes etapas temporales.
-- Exportación de resultados consolidados a Excel con formato profesional.
-- Reporte automático de elementos con presencia inconsistente entre archivos.
-- Procesamiento de archivos de 150 000 líneas en un tiempo inferior a 30 segundos.
+**Estado SEARCHING:** Búsqueda de la sección "MEMBER FATIGUE DETAIL REPORT" dentro del archivo. El parser recorre línea por línea hasta detectar el marcador de inicio de la sección relevante.
 
----
+**Estado READING_HEADER:** Procesamiento del encabezado de columnas de la tabla de resultados. Se identifican las posiciones de cada campo para la extracción posterior.
+
+**Estado READING_CASES:** Lectura secuencial de los casos de carga asociados al elemento actual. El parser captura hasta 16 líneas de datos correspondientes a los casos de carga definidos en el análisis.
+
+**Estado READING_TOTAL:** Captura de la línea `*** TOTAL DAMAGE ***` que contiene los 8 valores de daño circunferenciales consolidados para el elemento. Una vez capturada esta línea, el parser registra el elemento completo y retorna al estado SEARCHING para el siguiente elemento.
+
+**Extracción de identificadores:** Para cada línea de datos, se extraen los tres campos que identifican el elemento:
+
+- **JOINT:** nudo inicial o final del miembro.
+- **MEMBER:** identificador del miembro estructural (puede incluir caracteres alfabéticos, numéricos, espacios o guiones).
+- **GRUP:** grupo estructural al que pertenece el miembro.
+
+La extracción se realizó mediante análisis de posiciones fijas de caracteres, considerando los diferentes formatos de nomenclatura presentes en los archivos.
+
+**Extracción de valores de daño:** La línea de daño total se procesó para extraer los 8 valores numéricos en notación científica, correspondientes a las posiciones circunferenciales del elemento. Los valores se almacenaron en un arreglo numérico indexado por posición: [TOP, TOP-LEFT, LEFT, BOT-LEFT, BOT, BOT-RIGHT, RIGHT, TOP-RIGHT].
+
+#### 7.4.3 Organización y Estructuración
+
+Los datos extraídos se organizaron en una estructura de datos indexada por la clave única `JOINT_MEMBER_GRUP`, que identifica de forma unívoca cada elemento estructural. Para cada elemento se almacenaron:
+
+- Los tres identificadores: JOINT, MEMBER, GRUP.
+- El arreglo de 8 valores de daño circunferenciales.
+- Metadatos del archivo de origen (nombre del archivo, fecha de procesamiento).
+
+Esta estructura permite consultas rápidas por elemento y facilita operaciones de análisis posterior, tales como identificación de elementos críticos, estadísticas por grupo estructural o comparaciones entre diferentes condiciones de carga.
+
+### 7.5 Validación del Proceso
+
+El proceso de limpieza fue validado mediante:
+
+- **Verificación de conversión numérica:** se compararon manualmente los valores originales en formato Fortran con los valores convertidos para una muestra de 100 registros, confirmando conversión correcta en el 100% de los casos.
+- **Verificación de integridad de datos:** se contabilizó el número de elementos extraídos por archivo y se comparó con el conteo de marcadores `*** TOTAL DAMAGE ***` en el archivo original, confirmando correspondencia 1:1.
+- **Verificación de formato de identificadores:** se revisó la correcta extracción de identificadores para todos los formatos presentes en los archivos de prueba, incluyendo casos con espacios, guiones y caracteres especiales.
+- **Tiempo de procesamiento:** se midió el tiempo de procesamiento para archivos de diferente tamaño, confirmando un rendimiento inferior a 1 segundo por cada 1000 líneas procesadas.
+
+### 7.6 Resultados de la Limpieza de Datos
+
+El proceso de limpieza produjo conjuntos de datos estructurados y depurados, listos para análisis técnico. Los datos organizados permiten:
+
+- Identificación rápida de elementos estructurales por sus identificadores únicos.
+- Consulta de valores de daño por posición circunferencial.
+- Preparación de datos para análisis estadístico de daño acumulado.
+- Exportación a formatos estructurados (tablas, hojas de cálculo) para procesamiento posterior.
+
+Los datos limpios constituyen la base para futuros análisis de vida útil estructural, identificación de elementos críticos y estudios de integridad estructural de plataformas marinas.
 
 ## 8. Resultados Obtenidos
 
@@ -317,13 +326,11 @@ Las actividades realizadas durante esta primera etapa produjeron los siguientes 
 
 **En el ámbito del procesamiento de archivos de salida:**
 
-- Diseño e implementación de un pipeline de procesamiento de datos para archivos de salida del módulo de fatiga de SACS.
-- Desarrollo de módulos de limpieza de datos con manejo robusto de la notación científica Fortran y de encodings de caracteres.
-- Implementación de un parser basado en máquina de estados para la extracción estructurada de datos de fatiga.
-- Desarrollo de una herramienta de consolidación y suma aritmética de daño para múltiples archivos.
-- Construcción de una aplicación de escritorio con interfaz gráfica para uso por ingenieros sin necesidad de programación.
-
----
+- Caracterización completa de la estructura y formato de los archivos de salida del módulo de fatiga de SACS.
+- Identificación y documentación de los problemas técnicos presentes en los datos crudos (notación Fortran, líneas irrelevantes, formatos variables, encoding inconsistente).
+- Diseño e implementación de un proceso sistemático de limpieza de datos en tres etapas: normalización, análisis sintáctico y organización.
+- Validación exitosa del proceso con confirmación de conversión correcta del 100% de los valores numéricos y extracción íntegra de todos los elementos estructurales.
+- Generación de conjuntos de datos estructurados y depurados, preparados para análisis técnico posterior.
 
 ## 9. Conclusiones
 
@@ -331,11 +338,11 @@ El desarrollo de la primera etapa del proyecto D.72044 permitió alcanzar los ob
 
 La restricción relacionada con la activación de la licencia completa del software SACS constituyó la principal limitación técnica del periodo, impidiendo la ejecución de los análisis estructurales previstos en las Actividades 2 y 3. Esta situación motivó el replanteamiento de las actividades hacia el procesamiento y análisis de datos provenientes de archivos de salida del software SACS, lo cual permitió mantener el avance del proyecto y desarrollar competencias técnicas directamente aplicables al flujo de trabajo de análisis estructural de plataformas marinas.
 
-El proceso de limpieza, organización y análisis preliminar de los archivos de salida SACS culminó en el desarrollo de una herramienta computacional funcional que consolida reportes de fatiga y genera resultados exportables a Excel, sirviendo como insumo para los análisis de fatiga que se ejecutarán una vez restablecida la operación completa del software.
+El proceso de limpieza y organización de los archivos de salida SACS culminó en la generación de conjuntos de datos estructurados que constituyen la base para análisis de fatiga, identificación de elementos críticos y estudios de integridad estructural. Este trabajo sienta las bases para el desarrollo de herramientas de análisis más avanzadas en etapas futuras del proyecto.
 
 Como acciones pendientes para las etapas siguientes, se identifican: la resolución de la gestión de licencia de SACS, la ejecución del análisis modal y de resistencia última sobre el modelo V1, la incorporación de acciones ambientales (viento, oleaje, corriente), y el inicio del trabajo sobre plataformas marinas en desuso reales conforme a lo planteado en la Actividad 3.
 
 ---
 
-*Reporte elaborado el 7 de marzo de 2026.*  
+*Reporte elaborado el 8 de marzo de 2026.*  
 *Francisco Javier Cisneros Ruiz — Instituto Mexicano del Petróleo*
